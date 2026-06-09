@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="admin">
+
+<h1>Admin Dashboard</h1>
+
+<input type="text" id="title" placeholder="Topic Title">
+
+<select id="category">
+<option>General Knowledge</option>
+<option>Science</option>
+<option>History</option>
+<option>Current Affairs</option>
+<option>Computer</option>
+</select>
+
+<textarea id="content" placeholder="Write Topic"></textarea>
+
+<button onclick="addTopic()">Publish Topic</button>
+
+<hr>
+
+<h2>All Topics</h2>
+
+<div id="adminTopics"></div>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
